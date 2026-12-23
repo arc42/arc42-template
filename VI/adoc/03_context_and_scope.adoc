@@ -1,0 +1,80 @@
+ifndef::imagesdir[:imagesdir: ../images]
+
+[[section-context-and-scope]]
+== Ngữ cảnh và phạm vi
+
+
+ifdef::arc42help[]
+[role="arc42help"]
+****
+.Nội dung
+Ngữ cảnh và phạm vi, đúng như tên gọi, phân định ranh giới giữa hệ thống của bạn (tức là phạm vi của bạn) và tất cả các tác nhân bên ngoài giao tiếp với hệ thống
+(các hệ thống bên ngoài và người dùng, tức là ngữ cảnh của hệ thống). Qua đó, phần này xác định các interface (giao diện) bên ngoài.
+
+Nếu cần, hãy phân biệt ngữ cảnh nghiệp vụ (đầu vào và đầu ra nghiệp vụ) với ngữ cảnh kỹ thuật (kênh, giao thức, phần cứng).
+
+.Ý nghĩa
+Interface nghiệp vụ và interface kỹ thuật với các tác nhân bên ngoài nằm trong số những khía cạnh trọng yếu nhất của hệ thống. Hãy đảm bảo bạn hiểu đầy đủ các interface này.
+
+.Hình thức trình bày
+Có nhiều lựa chọn:
+
+* Sơ đồ ngữ cảnh
+* Danh sách các tác nhân bên ngoài và interface tương ứng
+
+
+.Tham khảo thêm
+
+Xem https://docs.arc42.org/section-3/[Ngữ cảnh và phạm vi] trong tài liệu hướng dẫn arc42.
+
+****
+endif::arc42help[]
+
+=== Ngữ cảnh nghiệp vụ
+
+ifdef::arc42help[]
+[role="arc42help"]
+****
+.Nội dung
+Đặc tả *tất cả* các tác nhân bên ngoài (người dùng, hệ thống CNTT, ...) kèm giải thích về đầu vào và đầu ra nghiệp vụ hoặc interface nghiệp vụ.
+Nếu muốn, bạn có thể bổ sung các định dạng hoặc giao thức truyền thông đặc thù của nghiệp vụ.
+
+.Ý nghĩa
+Tất cả các bên liên quan nên hiểu dữ liệu nào được trao đổi giữa hệ thống và môi trường xung quanh.
+
+.Hình thức trình bày
+Dùng bất kỳ loại sơ đồ nào vừa thể hiện hệ thống dưới dạng hộp đen (black box) vừa đặc tả các interface nghiệp vụ với các tác nhân bên ngoài.
+
+Thay vào đó (hoặc bổ sung thêm), bạn có thể dùng bảng.
+Tiêu đề của bảng là tên hệ thống; ba cột lần lượt chứa tên tác nhân bên ngoài, đầu vào và đầu ra.
+
+****
+endif::arc42help[]
+
+**<Sơ đồ hoặc bảng>**
+
+**<Tùy chọn: giải thích các interface nghiệp vụ bên ngoài>**
+
+=== Ngữ cảnh kỹ thuật
+
+ifdef::arc42help[]
+[role="arc42help"]
+****
+.Nội dung
+Các interface kỹ thuật (kênh và phương tiện truyền dẫn) giữa hệ thống và môi trường xung quanh. Kèm theo là ánh xạ đầu vào/đầu ra nghiệp vụ sang các kênh, tức là giải thích đầu vào/đầu ra nào dùng kênh nào.
+
+.Ý nghĩa
+Nhiều bên liên quan đưa ra quyết định kiến trúc dựa trên các interface kỹ thuật giữa hệ thống và ngữ cảnh của hệ thống. Đặc biệt, người thiết kế hạ tầng hoặc phần cứng quyết định các interface kỹ thuật này.
+
+.Hình thức trình bày
+Ví dụ: sơ đồ triển khai UML mô tả các kênh đến những hệ thống bên ngoài,
+kèm theo bảng ánh xạ cho thấy mối quan hệ giữa các kênh và đầu vào/đầu ra.
+
+****
+endif::arc42help[]
+
+**<Sơ đồ hoặc bảng>**
+
+**<Tùy chọn: giải thích các interface kỹ thuật>**
+
+**<Ánh xạ đầu vào/đầu ra sang các kênh>**

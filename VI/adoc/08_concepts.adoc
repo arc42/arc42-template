@@ -1,0 +1,65 @@
+ifndef::imagesdir[:imagesdir: ../images]
+
+[[section-concepts]]
+== Khái niệm xuyên suốt
+
+
+ifdef::arc42help[]
+[role="arc42help"]
+****
+.Nội dung
+Phần này mô tả các khái niệm xuyên suốt (cross-cutting concept), tức là các thông lệ, pattern, quy định hoặc ý tưởng giải pháp.
+Những khái niệm như vậy thường liên quan đến nhiều khối xây dựng.
+Các khái niệm này có thể bao gồm nhiều chủ đề khác nhau, chẳng hạn các chủ đề trong sơ đồ sau:
+
+image::08-concepts-VI.drawio.png["Các chủ đề có thể có của khái niệm xuyên suốt"]
+
+.Ý nghĩa
+Các khái niệm là cơ sở cho _tính toàn vẹn về khái niệm_ (conceptual integrity), tức là tính nhất quán và tính đồng nhất của kiến trúc.
+Vì vậy, các khái niệm góp phần quan trọng vào việc đạt được các đặc tính chất lượng bên trong của hệ thống.
+
+Đây là chỗ dành sẵn trong mẫu để đặc tả những khái niệm như vậy một cách thống nhất.
+
+Nhiều khái niệm trong số này liên quan hoặc ảnh hưởng đến một số khối xây dựng của bạn.
+
+.Hình thức trình bày
+Có thể trình bày theo nhiều hình thức:
+
+* Tài liệu mô tả khái niệm với cấu trúc bất kỳ
+* Bản hiện thực (implementation) minh họa, đặc biệt là cho các khái niệm kỹ thuật
+* Trích đoạn mô hình xuyên suốt hoặc kịch bản xuyên suốt, dùng ký pháp của các khung nhìn kiến trúc
+
+.Cấu trúc
+**Chỉ** chọn những chủ đề cần thiết nhất cho hệ thống của bạn và đặt cho mỗi chủ đề một tiêu đề cấp 2 trong phần này (ví dụ: 8.1, 8.2, v.v.).
+
+ĐỪNG CỐ bao quát tất cả các chủ đề trong sơ đồ nói trên.
+
+
+.Tham khảo thêm
+
+Một số chủ đề trong hệ thống thường liên quan đến nhiều khối xây dựng, phần tử phần cứng hoặc quy trình phát triển.
+Có thể sẽ dễ hơn nếu truyền đạt hoặc ghi lại những chủ đề _xuyên suốt_ như vậy tập trung ở một nơi, thay vì lặp lại trong phần mô tả của từng khối xây dựng, phần tử phần cứng hoặc quy trình phát triển liên quan.
+
+Một số khái niệm có thể liên quan đến **tất cả** các phần tử của hệ thống, số khác có thể chỉ liên quan đến một vài phần tử.
+Trong sơ đồ trên, ghi log liên quan đến cả ba thành phần, còn bảo mật chỉ liên quan đến hai thành phần.
+
+
+Xem https://docs.arc42.org/section-8/[Khái niệm xuyên suốt] trong tài liệu hướng dẫn arc42.
+****
+endif::arc42help[]
+
+=== _<Khái niệm 1>_
+
+_<giải thích>_
+
+
+
+=== _<Khái niệm 2>_
+
+_<giải thích>_
+
+...
+
+=== _<Khái niệm n>_
+
+_<giải thích>_

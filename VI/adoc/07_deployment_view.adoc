@@ -1,0 +1,100 @@
+ifndef::imagesdir[:imagesdir: ../images]
+
+[[section-deployment-view]]
+
+
+== Khung nhìn triển khai
+
+ifdef::arc42help[]
+[role="arc42help"]
+****
+.Nội dung
+Khung nhìn triển khai (deployment view) mô tả:
+
+ 1. Hạ tầng kỹ thuật dùng để chạy hệ thống, với các phần tử hạ tầng như vị trí địa lý, môi trường, máy tính, bộ xử lý, kênh và topology mạng cũng như các phần tử hạ tầng khác
+
+2. Ánh xạ các khối xây dựng (phần mềm) vào các phần tử hạ tầng đó
+
+Hệ thống thường chạy trên nhiều môi trường khác nhau, ví dụ: môi trường phát triển, môi trường kiểm thử, môi trường production. Khi đó, bạn nên lập tài liệu cho tất cả các môi trường liên quan.
+
+Đặc biệt, hãy lập tài liệu về khung nhìn triển khai nếu phần mềm của bạn chạy dưới dạng hệ thống phân tán trên nhiều máy tính, bộ xử lý, máy chủ hoặc container, hoặc khi bạn tự thiết kế và chế tạo bộ xử lý và chip phần cứng.
+
+Dưới góc nhìn phần mềm, chỉ cần ghi lại những phần tử hạ tầng cần thiết để thể hiện cách triển khai các khối xây dựng. Kiến trúc sư phần cứng có thể đi xa hơn và mô tả hạ tầng ở bất kỳ mức độ chi tiết nào mà họ cần.
+
+.Ý nghĩa
+Phần mềm không thể chạy nếu không có phần cứng.
+Hạ tầng nằm bên dưới phần mềm có thể và sẽ ảnh hưởng đến hệ thống và/hoặc một số
+khái niệm xuyên suốt. Vì vậy, cần nắm rõ hạ tầng.
+
+.Hình thức trình bày
+
+Có thể bạn đã đưa sơ đồ triển khai ở mức cao nhất vào phần 3.2 dưới dạng
+ngữ cảnh kỹ thuật, trong đó hạ tầng của bạn là MỘT hộp đen. Trong phần 7 này, bạn có thể
+phóng to hộp đen đó bằng các sơ đồ triển khai bổ sung:
+
+* UML có sơ đồ triển khai để thể hiện khung nhìn này. Hãy dùng loại sơ đồ đó, có thể kèm các sơ đồ lồng nhau,
+khi hạ tầng của bạn phức tạp hơn.
+* Khi các bên liên quan (về phần cứng) thích dùng loại sơ đồ khác thay vì sơ đồ triển khai, hãy để họ dùng bất kỳ loại nào thể hiện được các node và kênh của hạ tầng.
+
+
+.Tham khảo thêm
+
+Xem https://docs.arc42.org/section-7/[Khung nhìn triển khai] trong tài liệu hướng dẫn arc42.
+
+****
+endif::arc42help[]
+
+=== Hạ tầng mức 1
+
+ifdef::arc42help[]
+[role="arc42help"]
+****
+Mô tả (thường kết hợp sơ đồ, bảng và văn bản):
+
+* Cách phân bố hệ thống trên nhiều vị trí, môi trường, máy tính, bộ xử lý, ... cũng như các kết nối vật lý giữa chúng
+* Những căn cứ hoặc lý do quan trọng của cấu trúc triển khai này
+* Đặc tính chất lượng và/hoặc hiệu năng của hạ tầng này
+* Ánh xạ các artifact phần mềm vào các phần tử của hạ tầng này
+
+Nếu có nhiều môi trường hoặc nhiều phương án triển khai, hãy sao chép và điều chỉnh phần này của arc42 cho tất cả các môi trường liên quan.
+****
+endif::arc42help[]
+
+_**<Sơ đồ tổng quan>**_
+
+Lý do::
+
+_<giải thích bằng văn bản>_
+
+Đặc tính chất lượng và/hoặc hiệu năng::
+
+_<giải thích bằng văn bản>_
+
+Ánh xạ các khối xây dựng vào hạ tầng::
+_<mô tả ánh xạ>_
+
+
+=== Hạ tầng mức 2
+
+ifdef::arc42help[]
+[role="arc42help"]
+****
+Tại đây, bạn có thể trình bày cấu trúc bên trong của (một số) phần tử hạ tầng ở mức 1.
+
+Hãy sao chép cấu trúc của mức 1 cho từng phần tử được chọn.
+****
+endif::arc42help[]
+
+==== _<Phần tử hạ tầng 1>_
+
+_<sơ đồ + giải thích>_
+
+==== _<Phần tử hạ tầng 2>_
+
+_<sơ đồ + giải thích>_
+
+...
+
+==== _<Phần tử hạ tầng n>_
+
+_<sơ đồ + giải thích>_

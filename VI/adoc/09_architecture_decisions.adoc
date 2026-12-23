@@ -1,0 +1,37 @@
+ifndef::imagesdir[:imagesdir: ../images]
+
+[[section-design-decisions]]
+== Quyết định kiến trúc
+
+
+ifdef::arc42help[]
+[role="arc42help"]
+****
+.Nội dung
+Các quyết định kiến trúc quan trọng, tốn kém, có quy mô lớn hoặc nhiều rủi ro, kèm theo lý do.
+Ở đây, “quyết định” nghĩa là chọn một phương án dựa trên các tiêu chí cho trước.
+
+Với mỗi quyết định kiến trúc, hãy tự cân nhắc xem nên ghi
+tập trung tại phần này hay ghi ngay tại nơi liên quan
+(ví dụ: trong mẫu hộp trắng của một khối xây dựng).
+
+Tránh trùng lặp.
+Trong phần 4, bạn đã ghi lại những quyết định quan trọng nhất của kiến trúc; hãy dẫn chiếu đến phần đó.
+
+.Ý nghĩa
+Các bên liên quan của hệ thống nên hiểu được các quyết định của bạn cũng như lý do dẫn đến các quyết định đó.
+
+.Hình thức trình bày
+Có nhiều lựa chọn:
+
+* ADR (bản ghi quyết định kiến trúc, xem https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions[Documenting Architecture Decisions], tạm dịch: “Ghi lại các quyết định kiến trúc”) cho mỗi quyết định quan trọng
+* Danh sách hoặc bảng, sắp xếp theo mức độ quan trọng và hệ quả
+* Hoặc chi tiết hơn, dưới dạng phần riêng cho từng quyết định
+
+.Tham khảo thêm
+
+Xem https://docs.arc42.org/section-9/[Quyết định kiến trúc] trong tài liệu hướng dẫn arc42.
+Tại đó, bạn sẽ tìm thấy các liên kết và ví dụ về ADR.
+
+****
+endif::arc42help[]

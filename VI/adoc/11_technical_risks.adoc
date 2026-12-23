@@ -1,0 +1,27 @@
+ifndef::imagesdir[:imagesdir: ../images]
+
+[[section-technical-risks]]
+== Rủi ro và nợ kỹ thuật
+
+
+ifdef::arc42help[]
+[role="arc42help"]
+****
+.Nội dung
+Danh sách các rủi ro kỹ thuật hoặc nợ kỹ thuật (technical debt) đã được xác định, sắp xếp theo thứ tự ưu tiên.
+
+.Ý nghĩa
+“Quản lý rủi ro là quản lý dự án dành cho người trưởng thành” (Tim Lister, Atlantic Systems Guild)
+
+Bạn nên lấy câu này làm phương châm khi phát hiện và đánh giá một cách có hệ thống các rủi ro và nợ kỹ thuật trong kiến trúc. Các bên liên quan ở cấp quản lý (ví dụ: người quản lý dự án, Product Owner) sẽ cần kết quả đánh giá này khi phân tích rủi ro tổng thể và lập kế hoạch cho các biện pháp xử lý.
+
+.Hình thức trình bày
+Danh sách các rủi ro và/hoặc nợ kỹ thuật, có thể kèm theo các biện pháp đề xuất để giảm thiểu, giảm nhẹ hoặc phòng tránh rủi ro, hay giảm bớt nợ kỹ thuật.
+
+
+.Tham khảo thêm
+
+Xem https://docs.arc42.org/section-11/[Rủi ro và nợ kỹ thuật] trong tài liệu hướng dẫn arc42.
+
+****
+endif::arc42help[]

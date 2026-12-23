@@ -20,6 +20,7 @@ It is used...
 In case you find issues within the template or its explanations, this is the repo to fix and issue pull requests :-)
 
 == Revisions
+* December 2026: first Vietnamese version
 * 9.1.3 (DE: 9.2.3, AZ: 9.1.4) and 8.3.3: November 2026:
   ** HTML with help: the help opens with a "?" button next to its heading instead of a callout at the right edge of the window. See #272
   ** The outdated image `10_stimulus.png` is no longer part of the downloads. NL: the unused file `termen.adoc` is no longer part of the AsciiDoc download; its terms are now in `NL/translation/terms.adoc` (see <<Translation Terms>>).
@@ -136,6 +137,10 @@ The following languages are currently available:
 | Ukrainian (UKR)
 | Ivan Bulyk, Larysa Visengeriyeva (visenger@gmail.com)
 | 2024-11-10  
+
+| Vietnamese (VI)
+| Viet Hai Nguyen (https://github.com/h2nguyen[@h2nguyen])
+| 2026-12-23
 
 |===
 

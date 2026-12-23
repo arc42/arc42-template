@@ -1,0 +1,88 @@
+// header file for arc42-template,
+// including all help texts
+//
+// ====================================
+
+// configure VI settings for asciidoc
+include::adoc/config.adoc[]
+
+= Mẫu tài liệu image:arc42-logo.svg[arc42]
+:revnumber: {revnumber}
+:revdate: {revdate}
+:revremark: {revremark}
+:toc-title: Mục lục
+
+//additional style for arc42 help callouts
+include::../common/styles/arc42-help-style.adoc[]
+
+
+
+include::adoc/about-arc42.adoc[]
+
+// horizontal line
+***
+
+ifdef::arc42help[]
+[role="arc42help"]
+****
+[NOTE]
+====
+Mẫu này là phiên bản có kèm phần trợ giúp và giải thích,
+dùng để làm quen với arc42 và hiểu các khái niệm.
+Để lập tài liệu cho hệ thống của riêng bạn, tốt hơn hết là dùng phiên bản không kèm trợ giúp (_plain_).
+====
+****
+endif::arc42help[]
+
+// numbering from here on
+:numbered:
+
+<<<<
+// 1. Giới thiệu và mục tiêu
+include::adoc/01_introduction_and_goals.adoc[]
+
+<<<<
+// 2. Ràng buộc kiến trúc
+include::adoc/02_architecture_constraints.adoc[]
+
+<<<<
+// 3. Ngữ cảnh và phạm vi
+include::adoc/03_context_and_scope.adoc[]
+
+<<<<
+// 4. Chiến lược giải pháp
+include::adoc/04_solution_strategy.adoc[]
+
+<<<<
+// 5. Khung nhìn khối xây dựng
+include::adoc/05_building_block_view.adoc[]
+
+<<<<
+// 6. Khung nhìn runtime
+include::adoc/06_runtime_view.adoc[]
+
+<<<<
+// 7. Khung nhìn triển khai
+include::adoc/07_deployment_view.adoc[]
+
+<<<<
+// 8. Khái niệm xuyên suốt
+include::adoc/08_concepts.adoc[]
+
+<<<<
+// 9. Quyết định kiến trúc
+include::adoc/09_architecture_decisions.adoc[]
+
+<<<<
+// 10. Yêu cầu chất lượng
+include::adoc/10_quality_requirements.adoc[]
+
+<<<<
+// 11. Rủi ro và nợ kỹ thuật
+include::adoc/11_technical_risks.adoc[]
+
+<<<<
+// 12. Bảng thuật ngữ
+include::adoc/12_glossary.adoc[]
+
+

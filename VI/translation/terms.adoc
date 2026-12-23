@@ -1,0 +1,87 @@
+= Translation terms: VI
+// This file is not part of the template: the arc42-generator never converts or publishes it.
+
+The terms of arc42 (reference list: `EN/translation/terms.adoc`) and the words this translation
+uses for them. The third column is optional: why this word was chosen, and which alternatives
+were rejected. An empty second column means that nobody has recorded the term yet.
+
+Add terms of your own at the end of the table.
+
+[cols="2,2,3", options="header"]
+|===
+| EN term | VI term | Why this term (optional)
+
+| Introduction and Goals | Giới thiệu và mục tiêu |
+| Architecture Constraints | Ràng buộc kiến trúc |
+| Context and Scope | Ngữ cảnh và phạm vi | _ngữ cảnh_ as in _sơ đồ ngữ cảnh_ (context diagram). Rejected: _bối cảnh_, used here for _background_ (10.2)
+| Solution Strategy | Chiến lược giải pháp |
+| Building Block View | Khung nhìn khối xây dựng | See _view / point of view_ below
+| Runtime View | Khung nhìn runtime | _runtime_ is what teams say. Rejected: _thời gian chạy_ alone, common in textbooks, but it can also be read as a duration. It follows in parentheses where chapter 6 introduces the view
+| Deployment View | Khung nhìn triển khai | _triển khai_ is used only for deployment, see _implementation_
+| Cross-cutting Concepts | Khái niệm xuyên suốt | Rejected: _cắt ngang_, much rarer
+| Architecture Decisions | Quyết định kiến trúc |
+| Quality Requirements | Yêu cầu chất lượng |
+| Risks and Technical Debts | Rủi ro và nợ kỹ thuật |
+| Glossary | Bảng thuật ngữ |
+| Requirements Overview | Tổng quan về yêu cầu |
+| Quality Goals | Mục tiêu chất lượng |
+| Stakeholders | Các bên liên quan |
+| Business Context | Ngữ cảnh nghiệp vụ | _nghiệp vụ_ (the subject matter) also stands for _domain_. Rejected: _kinh doanh_ (commerce), used here for _business goals_ and _business value_
+| Technical Context | Ngữ cảnh kỹ thuật |
+| Whitebox Overall System | Hộp trắng toàn hệ thống |
+| Level (1, 2, 3) | Mức (1, 2, 3) | _mức 1_ as in the levels of data flow diagrams. Rejected: _tầng_ (used for _layer_) and _cấp_ (used for heading levels)
+| Runtime Scenario | Kịch bản runtime |
+| Infrastructure Level (1, 2) | Hạ tầng mức (1, 2) |
+| Quality Requirements Overview | Tổng quan về yêu cầu chất lượng |
+| Quality Scenarios | Kịch bản chất lượng |
+| Building block | khối xây dựng | Rejected: _thành phần_, which means component
+| Black box | hộp đen |
+| White box | hộp trắng |
+| Interface | interface | Rejected: _giao diện_ alone, the usual word in textbooks, which many readers take for the user interface. It follows in parentheses where chapters 3 and 5 describe interfaces
+| Constraint | ràng buộc |
+| Stakeholder | bên liên quan | _liên quan_ already means _relevant_, so _relevant stakeholders_ (chapter 1) is simply _các bên liên quan_
+| Communication partner / neighboring system | tác nhân bên ngoài / hệ thống bên ngoài | _tác nhân_ (actor) is the usual word in UML textbooks for persons and systems that interact with the system from outside. Rejected: _thực thể bên ngoài_ (also used, but _thực thể_ is first of all the entity of a data model), _đối tác giao tiếp_ (_đối tác_ is a business partner) and _hệ thống lân cận_ (found only in a machine translation)
+| Channel | kênh |
+| Infrastructure element | phần tử hạ tầng | Rejected: _thành phần hạ tầng_, the more usual expression, because _thành phần_ means component
+| Technical debt | nợ kỹ thuật |
+| Contents | Nội dung |
+| Motivation | Ý nghĩa | Label of the help texts only. The field _Motivation_ in chapters 5 and 7 is a justification: _Lý do_. Rejected: _Động lực_ (used in textbooks and translated docs, but first of all personal drive) and _Động cơ_ (also engine)
+| Form | Hình thức trình bày | Rejected: _Hình thức_ alone (vague) and _Biểu mẫu_ (a form to fill in)
+| Further Information | Tham khảo thêm |
+| View / point of view | khung nhìn / góc nhìn | _khung nhìn_ is used for an architecture view in a textbook on software architecture and in translated articles on it. Many other texts write _góc nhìn_ for both
+| Implementation, to implement | hiện thực | There is no standard word. It also means _reality_, so the English word follows in parentheses at the first mention in a chapter. Rejected: _triển khai_ (deployment) and _cài đặt_ (the most frequent word in textbooks, but it also means _to install_)
+| Template / pattern | mẫu / pattern | Both can be _mẫu_ in Vietnamese, so _pattern_, _architectural pattern_ and _design pattern_ stay English. The diagram of chapter 8 adds the Vietnamese words in parentheses: _mẫu_, _mẫu kiến trúc_, _mẫu thiết kế_
+| Class / layer / tier | lớp / tầng / tier | _lớp_ and _tầng_ are often mixed. Vietnamese has no separate word for _tier_
+| Component / element | thành phần / phần tử |
+| Rationale, justification | lý do | In 7.1, beside _motivations_ (_lý do_), _justifications_ is _căn cứ_
+| Quality attribute / qualities, quality features | thuộc tính chất lượng / đặc tính chất lượng |
+| Usage / application / use case scenario | kịch bản sử dụng / kịch bản ứng dụng / kịch bản use case |
+| Source / stimulus | nguồn / kích thích | Rejected: _tác nhân kích thích_, because _tác nhân_ means actor
+| Artifact | artifact | Vietnamese texts disagree: _sản phẩm_, _tạo tác_, _vật phẩm_, _tạo phẩm_
+| Response / reaction / to fulfill | phản hồi / phản ứng / đáp ứng | Rejected for _response_: _đáp ứng_, the word of the lectures on quality scenarios, because _đáp ứng yêu cầu_ means to fulfill a requirement. To react to a request is _phản hồi_ (10.2)
+| Measure (of a response) / metric | thước đo / chỉ số |
+| Measures (against risks) | biện pháp | To minimize, mitigate, avoid risks: _giảm thiểu_, _giảm nhẹ_, _phòng tránh_
+| Environment / environment of the system | môi trường / môi trường xung quanh |
+| Background | bối cảnh |
+| Availability / usability | tính sẵn sàng / tính dễ sử dụng | _tính khả dụng_ is used for both, so it is not used here
+| Logging / monitoring | ghi log / giám sát | _ghi log_ is what teams say. Rejected: _ghi nhật ký_, equally common, above all in official documents and translated docs
+| Section | phần | The same word as in `:chapter-signifier:`
+| Driving forces | yếu tố chi phối | No established word found. Rejected: _yếu tố ảnh hưởng_ (used in an official document template), because _ảnh hưởng_ is only to influence, and _động lực_, first of all personal drive
+| Fundamental (decisions) | mang tính nền tảng | _nền tảng_ alone is also the word for _platform_
+| Category (of quality requirements) | nhóm yêu cầu | Rejected: _hạng mục_, usually a single work item
+| Request | request | _yêu cầu_ means _requirement_
+| Diagram | sơ đồ | Rejected: _biểu đồ_, common in UML textbooks, but also a chart
+| Performance | hiệu năng | Rejected: _hiệu suất_, also efficiency
+| Instance / node | instance / node | Rejected: _thể hiện_ (used in textbooks), because it is also the verb _to show_, and _nút_, also a button
+| Conceptual integrity | tính toàn vẹn về khái niệm | _khái niệm_ keeps the link to the concepts of chapter 8. Rejected: _toàn vẹn về ý niệm_ and _toàn vẹn quan niệm_, found in one text each
+| Open issue | điểm còn bỏ ngỏ | No established word found. Rejected: _vấn đề mở_ (used in a few textbooks), because it would repeat _vấn đề_ (problem) in the same line
+| Architecture decision record (ADR) | bản ghi quyết định kiến trúc | More common than _hồ sơ quyết định kiến trúc_. No published translation of the article _Documenting Architecture Decisions_ found, so its title stays and is followed by our own translation (_tạm dịch_)
+| Under the hood (diagram of chapter 8) | bên trong hệ thống |
+| Process control (diagram of chapter 8) | điều khiển luồng xử lý |
+| Persistence (diagram of chapter 8) | lưu trữ dữ liệu |
+| Build, tracing, observability, clustering, schema, CRUD (diagram of chapter 8) | stay in English | Followed by the Vietnamese words in parentheses, so that everybody understands the diagram: _biên dịch, đóng gói_; _truy vết_; _khả năng quan sát_; _phân cụm_; _lược đồ dữ liệu_; _tạo, đọc, cập nhật, xóa_
+| Refined (diagram of chapter 5) | chi tiết hóa |
+| Concern | mối quan tâm | Only in the diagram of chapter 8
+| Safety / security / information security | an toàn / bảo mật / an toàn thông tin | _an toàn_ alone can mean both, so the diagram of chapter 8 adds _safety_
+| Quality characteristics of ISO 25010:2023 | tính phù hợp chức năng, hiệu năng, khả năng tương thích, khả năng tương tác, độ tin cậy, tính bảo mật, khả năng bảo trì, tính linh hoạt, tính an toàn | In the order of the diagram of chapter 1. No official Vietnamese edition of the standard found
+|===

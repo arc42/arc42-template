@@ -1,0 +1,112 @@
+ifndef::imagesdir[:imagesdir: ../images]
+
+[[section-quality-scenarios]]
+== Yêu cầu chất lượng
+
+
+ifdef::arc42help[]
+[role="arc42help"]
+****
+
+.Nội dung
+Phần này chứa tất cả các yêu cầu chất lượng có liên quan.
+
+Những yêu cầu quan trọng nhất đã được mô tả trong phần 1.2 (Mục tiêu chất lượng), vì vậy ở đây chỉ nên dẫn chiếu đến các yêu cầu đó.
+Trong phần 10 này, bạn cũng nên ghi lại những yêu cầu chất lượng ít quan trọng hơn, tức là những yêu cầu không gây ra rủi ro lớn nếu không được đáp ứng đầy đủ (nhưng có thể thuộc loại “có thì tốt”, _nice-to-have_).
+
+.Ý nghĩa
+Vì yêu cầu chất lượng ảnh hưởng nhiều đến các quyết định kiến trúc, bạn nên biết những đặc tính chất lượng nào thực sự quan trọng đối với các bên liên quan, ở dạng cụ thể và đo lường được.
+
+
+.Tham khảo thêm
+
+* Xem https://docs.arc42.org/section-10/[Yêu cầu chất lượng] trong tài liệu hướng dẫn arc42.
+* Xem nội dung phong phú của https://quality.arc42.org[mô hình chất lượng Q42 trên https://quality.arc42.org].
+
+****
+endif::arc42help[]
+
+
+=== Tổng quan về yêu cầu chất lượng
+
+ifdef::arc42help[]
+[role="arc42help"]
+****
+
+.Nội dung
+Tổng quan hoặc bản tóm tắt về các yêu cầu chất lượng.
+
+
+.Ý nghĩa
+Trên thực tế, thường có hàng chục (thậm chí hàng trăm) yêu cầu chất lượng chi tiết.
+Trong phần tổng quan này, bạn nên cố gắng tóm tắt, ví dụ bằng cách mô tả các nhóm yêu cầu hoặc chủ đề (như gợi ý của https://www.iso.org/obp/ui/#iso:std:iso-iec:25010:ed-2:v1:en[ISO 25010:2023] hoặc https://quality.arc42.org[Q42]).
+
+Nếu các mô tả tóm tắt này đã chính xác, đủ cụ thể và đo lường được, bạn có thể bỏ qua phần 10.2.
+
+.Hình thức trình bày
+Dùng một bảng đơn giản, trong đó mỗi dòng gồm một nhóm yêu cầu hoặc chủ đề, kèm mô tả ngắn gọn về yêu cầu chất lượng.
+Hoặc bạn có thể dùng sơ đồ tư duy để sắp xếp các yêu cầu chất lượng này.
+Tài liệu chuyên ngành cũng mô tả ý tưởng về _cây thuộc tính chất lượng_: lấy thuật ngữ chung “chất lượng” làm gốc rồi chi tiết hóa dần theo dạng cây.
+[Bass+21] đã đưa ra thuật ngữ “Quality Attribute Utility Tree” cho mục đích này.
+
+
+
+****
+endif::arc42help[]
+
+
+=== Kịch bản chất lượng
+
+ifdef::arc42help[]
+[role="arc42help"]
+****
+
+.Nội dung
+Kịch bản chất lượng cụ thể hóa các yêu cầu chất lượng và đóng vai trò tiêu chí chấp nhận (acceptance criteria), cho phép xác định xem các yêu cầu đó đã được đáp ứng hay chưa.
+Hãy đảm bảo các kịch bản của bạn cụ thể và đo lường được.
+
+
+
+Có hai loại kịch bản đặc biệt hữu ích:
+
+* _Kịch bản sử dụng_ (còn gọi là kịch bản ứng dụng hoặc kịch bản use case) mô tả phản ứng của hệ thống lúc runtime đối với một kích thích (stimulus) nhất định.
+Loại này cũng bao gồm các kịch bản mô tả tính hiệu quả hoặc hiệu năng của hệ thống.
+Ví dụ: Hệ thống phản hồi request của người dùng trong vòng một giây.
+* _Kịch bản thay đổi_ mô tả tác động mong muốn của việc sửa đổi hoặc mở rộng hệ thống hay môi trường ngay xung quanh hệ thống.
+Ví dụ: Hiện thực (implement) thêm chức năng hoặc thay đổi yêu cầu đối với một thuộc tính chất lượng, rồi đo công sức hoặc thời gian cần cho thay đổi đó.
+
+
+.Hình thức trình bày
+
+Thông tin điển hình của các kịch bản chi tiết gồm:
+
+Ở dạng ngắn (được ưa dùng trong mô hình Q42):
+
+* **Ngữ cảnh/bối cảnh**: Loại hệ thống hoặc thành phần nào, môi trường hoặc tình huống ra sao?
+* **Nguồn/kích thích**: Ai hoặc điều gì bắt đầu hoặc kích hoạt một hành vi, phản ứng hoặc hành động?
+* **Chỉ số/tiêu chí chấp nhận**: Phản hồi kèm theo _thước đo_ hoặc _chỉ số_
+
+
+Dạng dài của kịch bản (được SEI và [Bass+21] ưa dùng) chi tiết hơn và gồm các thông tin sau:
+
+* **Mã kịch bản**: Mã định danh duy nhất của kịch bản
+* **Tên kịch bản**: Tên ngắn gọn, nêu rõ nội dung của kịch bản
+* **Nguồn**: Thực thể (người dùng, hệ thống hoặc sự kiện) bắt đầu kịch bản
+* **Kích thích**: Sự kiện kích hoạt hoặc điều kiện mà hệ thống phải xử lý
+* **Môi trường**: Ngữ cảnh vận hành hoặc điều kiện khi hệ thống tiếp nhận kích thích
+* **Artifact**: Các khối xây dựng hoặc phần tử khác của hệ thống chịu ảnh hưởng của kích thích
+* **Phản hồi**: Kết quả hoặc hành vi của hệ thống khi phản ứng với kích thích
+* **Thước đo phản hồi**: Tiêu chí hoặc chỉ số dùng để đánh giá phản hồi của hệ thống
+
+
+.Ví dụ
+Xem các ví dụ chi tiết về yêu cầu chất lượng trên https://quality.arc42.org[trang web của mô hình chất lượng Q42].
+
+.Tham khảo thêm
+
+* Len Bass, Paul Clements, Rick Kazman: “Software Architecture in Practice”, ấn bản thứ 4, Addison-Wesley, 2021.
+
+****
+
+
+endif::arc42help[]
