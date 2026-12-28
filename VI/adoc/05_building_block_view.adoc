@@ -1,0 +1,225 @@
+ifndef::imagesdir[:imagesdir: ../images]
+
+[[section-building-block-view]]
+
+
+== Khung nhìn khối xây dựng
+
+ifdef::arc42help[]
+[role="arc42help"]
+****
+.Nội dung
+Khung nhìn khối xây dựng (building block view) thể hiện sự phân rã tĩnh của hệ thống thành các khối xây dựng (module, thành phần, hệ thống con, lớp, interface, gói, thư viện, framework, tầng, phân vùng, tier, hàm, macro, thao tác, cấu trúc dữ liệu, ...) cũng như các phụ thuộc giữa chúng (mối quan hệ, liên kết, ...).
+
+Khung nhìn này là bắt buộc đối với mọi tài liệu kiến trúc.
+Nếu ví hệ thống như một ngôi nhà thì đây là _bản vẽ mặt bằng_.
+
+.Ý nghĩa
+Để luôn có cái nhìn tổng quan về mã nguồn, hãy làm cho cấu trúc mã nguồn trở nên dễ hiểu
+thông qua trừu tượng hóa.
+
+Nhờ đó, bạn có thể trao đổi với các bên liên quan ở mức trừu tượng mà không để lộ chi tiết hiện thực (implementation).
+
+.Hình thức trình bày
+Khung nhìn khối xây dựng là tập hợp phân cấp (xem hình bên dưới) gồm các hộp đen (black box), hộp trắng (white box)
+và phần mô tả tương ứng.
+
+image::05_building_blocks-VI.drawio.png["Phân cấp các khối xây dựng"]
+
+*Mức 1* là mô tả hộp trắng của toàn hệ thống cùng với mô tả hộp đen
+của tất cả các khối xây dựng bên trong.
+
+*Mức 2* phóng to một số khối xây dựng của mức 1.
+Vì vậy, mức này gồm mô tả hộp trắng của các khối xây dựng được chọn ở mức 1 cùng với mô tả hộp đen của những khối xây dựng bên trong các khối đó.
+
+*Mức 3* phóng to các khối xây dựng được chọn ở mức 2, và cứ thế tiếp tục.
+
+
+.Tham khảo thêm
+
+Xem https://docs.arc42.org/section-5/[Khung nhìn khối xây dựng] trong tài liệu hướng dẫn arc42.
+
+****
+endif::arc42help[]
+
+=== Hộp trắng toàn hệ thống
+
+ifdef::arc42help[]
+[role="arc42help"]
+****
+Tại đây, bạn dùng mẫu hộp trắng sau đây để mô tả cách phân rã toàn hệ thống. Mẫu này gồm:
+
+ * Sơ đồ tổng quan
+ * Lý do phân rã như vậy
+ * Mô tả hộp đen của các khối xây dựng bên trong. Với các mô tả này, chúng tôi đưa ra các phương án sau:
+
+   ** Dùng _một_ bảng để có cái nhìn tổng quan ngắn gọn và thiết thực về tất cả các khối xây dựng bên trong và interface của các khối đó
+   ** Dùng danh sách mô tả hộp đen của các khối xây dựng theo mẫu hộp đen (xem bên dưới).
+   Tùy công cụ bạn chọn, danh sách này có thể là các mục con (trong file văn bản), các trang con (trong wiki) hoặc các phần tử lồng nhau (trong công cụ mô hình hóa).
+
+
+ * (Tùy chọn) Những interface (giao diện) quan trọng chưa được giải thích trong mẫu hộp đen của khối xây dựng nhưng lại rất cần thiết để hiểu hộp trắng.
+Vì có rất nhiều cách đặc tả interface nên chúng tôi không đưa ra mẫu riêng cho interface.
+ Trong trường hợp xấu nhất, bạn phải đặc tả và mô tả cú pháp, ngữ nghĩa, giao thức, cách xử lý lỗi,
+ giới hạn, phiên bản, đặc tính chất lượng, khả năng tương thích cần thiết và nhiều thứ khác nữa.
+Trong trường hợp tốt nhất, chỉ cần vài ví dụ hoặc chữ ký hàm đơn giản là đủ.
+
+****
+endif::arc42help[]
+
+_**<Sơ đồ tổng quan>**_
+
+Lý do::
+
+_<giải thích bằng văn bản>_
+
+
+Các khối xây dựng bên trong::
+_<Mô tả các khối xây dựng bên trong (hộp đen)>_
+
+Các interface quan trọng::
+_<Mô tả các interface quan trọng>_
+
+ifdef::arc42help[]
+[role="arc42help"]
+****
+Chèn phần giải thích của bạn về các hộp đen ở mức 1:
+
+Nếu dùng dạng bảng, bạn chỉ mô tả các hộp đen bằng tên và
+trách nhiệm theo cấu trúc sau:
+
+[cols="1,2" options="header"]
+|===
+| **Tên** | **Trách nhiệm**
+| _<hộp đen 1>_ | _<Văn bản>_
+| _<hộp đen 2>_ | _<Văn bản>_
+|===
+
+
+
+Nếu dùng danh sách mô tả hộp đen, bạn điền một mẫu hộp đen riêng cho từng khối xây dựng quan trọng.
+Tiêu đề của mẫu là tên của hộp đen đó.
+****
+endif::arc42help[]
+
+==== <Tên hộp đen 1>
+
+ifdef::arc42help[]
+[role="arc42help"]
+****
+Tại đây, bạn mô tả <hộp đen 1>
+theo mẫu hộp đen sau đây:
+
+* Mục đích/trách nhiệm
+* (Các) interface, nếu chưa được tách thành đoạn riêng. Phần mô tả interface có thể bao gồm cả đặc tính chất lượng và đặc tính hiệu năng.
+* (Tùy chọn) Đặc tính chất lượng/hiệu năng của hộp đen, ví dụ: tính sẵn sàng, hành vi lúc runtime, ...
+* (Tùy chọn) Vị trí thư mục/file
+* (Tùy chọn) Các yêu cầu được đáp ứng (nếu bạn cần truy vết đến yêu cầu)
+* (Tùy chọn) Điểm còn bỏ ngỏ/vấn đề/rủi ro
+
+****
+endif::arc42help[]
+
+_<Mục đích/trách nhiệm>_
+
+_<(Các) interface>_
+
+_<(Tùy chọn) Đặc tính chất lượng/hiệu năng>_
+
+_<(Tùy chọn) Vị trí thư mục/file>_
+
+_<(Tùy chọn) Các yêu cầu được đáp ứng>_
+
+_<(Tùy chọn) Điểm còn bỏ ngỏ/vấn đề/rủi ro>_
+
+
+
+
+==== <Tên hộp đen 2>
+
+_<mẫu hộp đen>_
+
+==== <Tên hộp đen n>
+
+_<mẫu hộp đen>_
+
+
+==== <Tên interface 1>
+
+...
+
+==== <Tên interface m>
+
+
+
+=== Mức 2
+
+ifdef::arc42help[]
+[role="arc42help"]
+****
+Tại đây, bạn có thể đặc tả cấu trúc bên trong của (một số) khối xây dựng ở mức 1 dưới dạng hộp trắng.
+
+Bạn phải quyết định khối xây dựng nào trong hệ thống đủ quan trọng để mô tả chi tiết như vậy.
+Hãy ưu tiên những gì quan trọng thay vì tính đầy đủ. Đặc tả những khối xây dựng quan trọng, gây bất ngờ, nhiều rủi ro, phức tạp hoặc hay thay đổi.
+Bỏ qua những phần bình thường, đơn giản, nhàm chán hoặc đã được chuẩn hóa của hệ thống.
+****
+endif::arc42help[]
+
+==== Hộp trắng _<khối xây dựng 1>_
+
+ifdef::arc42help[]
+[role="arc42help"]
+****
+...mô tả cấu trúc bên trong của _khối xây dựng 1_.
+****
+endif::arc42help[]
+
+_<mẫu hộp trắng>_
+
+==== Hộp trắng _<khối xây dựng 2>_
+
+
+_<mẫu hộp trắng>_
+
+...
+
+==== Hộp trắng _<khối xây dựng m>_
+
+
+_<mẫu hộp trắng>_
+
+
+
+=== Mức 3
+
+ifdef::arc42help[]
+[role="arc42help"]
+****
+Tại đây, bạn có thể đặc tả cấu trúc bên trong của (một số) khối xây dựng ở mức 2 dưới dạng hộp trắng.
+
+Khi cần các mức chi tiết hơn cho kiến trúc của mình, hãy sao chép
+phần này của arc42 cho các mức bổ sung.
+****
+endif::arc42help[]
+
+==== Hộp trắng <_khối xây dựng x.1_>
+
+ifdef::arc42help[]
+[role="arc42help"]
+****
+Đặc tả cấu trúc bên trong của _khối xây dựng x.1_.
+****
+endif::arc42help[]
+
+_<mẫu hộp trắng>_
+
+
+==== Hộp trắng <_khối xây dựng x.2_>
+
+_<mẫu hộp trắng>_
+
+
+
+==== Hộp trắng <_khối xây dựng y.1_>
+
+_<mẫu hộp trắng>_

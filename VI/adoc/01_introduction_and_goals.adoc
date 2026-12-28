@@ -1,0 +1,123 @@
+ifndef::imagesdir[:imagesdir: ../images]
+
+[[section-introduction-and-goals]]
+== Giới thiệu và mục tiêu
+
+ifdef::arc42help[]
+[role="arc42help"]
+****
+Mô tả các yêu cầu có liên quan và các yếu tố chi phối mà kiến trúc sư phần mềm và nhóm phát triển phải tính đến.
+Bao gồm:
+
+* Các mục tiêu kinh doanh đằng sau hệ thống
+* Các tính năng thiết yếu
+* Các yêu cầu chức năng thiết yếu
+* Các mục tiêu chất lượng của kiến trúc
+* Các bên liên quan (stakeholder) và những kỳ vọng của họ
+****
+endif::arc42help[]
+
+=== Tổng quan về yêu cầu
+
+ifdef::arc42help[]
+[role="arc42help"]
+****
+.Nội dung
+Mô tả ngắn gọn các yêu cầu chức năng và yếu tố chi phối, kèm trích đoạn (hoặc bản tóm tắt)
+các yêu cầu. Liên kết đến các tài liệu yêu cầu (hy vọng là đã có),
+kèm số phiên bản và thông tin về nơi tìm tài liệu.
+
+.Ý nghĩa
+Dưới góc nhìn của người dùng cuối, hệ thống được xây dựng hoặc sửa đổi nhằm
+hỗ trợ tốt hơn cho hoạt động nghiệp vụ và/hoặc nâng cao chất lượng.
+
+.Hình thức trình bày
+Mô tả ngắn gọn bằng văn bản, có thể ở dạng bảng use case.
+Nếu đã có tài liệu yêu cầu, phần tổng quan này nên dẫn chiếu đến các tài liệu đó.
+
+Hãy giữ các trích đoạn này càng ngắn càng tốt. Cân nhắc giữa tính dễ đọc của tài liệu này và nguy cơ trùng lặp với các tài liệu yêu cầu.
+
+
+.Tham khảo thêm
+
+Xem https://docs.arc42.org/section-1/[Giới thiệu và mục tiêu] trong tài liệu hướng dẫn arc42.
+
+****
+endif::arc42help[]
+
+=== Mục tiêu chất lượng
+
+ifdef::arc42help[]
+[role="arc42help"]
+****
+.Nội dung
+Ba (tối đa năm) mục tiêu chất lượng hàng đầu của kiến trúc, tức là những mục tiêu cần đạt được mà các bên liên quan chính coi là quan trọng nhất.
+Ở đây, chúng tôi muốn nói đến chính mục tiêu chất lượng của kiến trúc. Đừng nhầm với mục tiêu của dự án.
+Hai loại mục tiêu này không nhất thiết trùng nhau.
+
+Hãy tham khảo tổng quan sau đây về các chủ đề có thể có (dựa trên tiêu chuẩn https://www.iso.org/obp/ui/#iso:std:iso-iec:25010:ed-2:v1:en[ISO 25010:2023]):
+
+image::01_2_iso-25010-topics-VI-2023.drawio.png["Các nhóm yêu cầu chất lượng"]
+
+Để xem một bộ sưu tập mở và phong phú hơn, gồm các đặc tính chất lượng, định nghĩa và ví dụ về yêu cầu, hãy tham khảo https://quality.arc42.org[mô hình chất lượng Q42].
+
+.Ý nghĩa
+Bạn nên biết mục tiêu chất lượng của những bên liên quan quan trọng nhất, vì các mục tiêu này sẽ ảnh hưởng đến những quyết định kiến trúc mang tính nền tảng.
+Hãy nêu thật cụ thể các đặc tính chất lượng này và tránh từ ngữ sáo rỗng.
+Nếu là kiến trúc sư mà bạn không biết chất lượng công việc của mình sẽ được đánh giá như thế nào...
+
+.Hình thức trình bày
+Bảng gồm các mục tiêu chất lượng và kịch bản cụ thể, sắp xếp theo thứ tự ưu tiên.
+****
+endif::arc42help[]
+
+=== Các bên liên quan
+
+ifdef::arc42help[]
+[role="arc42help"]
+****
+.Nội dung
+Tổng quan rõ ràng về các bên liên quan của hệ thống, tức là mọi cá nhân, vai trò hoặc tổ chức thuộc một trong các trường hợp sau:
+
+* Nên nắm được kiến trúc
+* Phải được thuyết phục về kiến trúc
+* Phải làm việc với kiến trúc hoặc với mã nguồn
+* Cần tài liệu kiến trúc cho công việc của mình
+* Phải đưa ra quyết định về hệ thống hoặc về quá trình phát triển hệ thống
+
+.Ý nghĩa
+Bạn nên biết tất cả các bên tham gia phát triển hệ thống hoặc chịu ảnh hưởng của hệ thống.
+Nếu không, bạn có thể gặp những bất ngờ khó chịu về sau trong quá trình phát triển.
+Các bên liên quan này quyết định phạm vi và mức độ chi tiết của cả công việc lẫn kết quả công việc của bạn.
+
+.Hình thức trình bày
+Bảng gồm tên vai trò, tên người và kỳ vọng của họ đối với chính tài liệu kiến trúc.
+Đừng lặp lại các yêu cầu chức năng và yêu cầu chất lượng của các bên liên quan.
+Ở đây, hãy xác định nhu cầu của họ về tài liệu.
+
+.Ví dụ
+Các vai trò bên liên quan sau đây thường gặp trong nhiều dự án. Hãy dùng bảng này làm
+điểm khởi đầu, sau đó điều chỉnh vai trò, tên và kỳ vọng cho phù hợp với dự án thực tế của bạn.
+Không phải dự án nào cũng có đủ các vai trò này, và một số dự án sẽ có thêm vai trò khác.
+
+[options="header",cols="1,2,2"]
+|===
+|Vai trò/tên|Liên hệ|Kỳ vọng
+|Product Owner|Quản lý sản phẩm|Xếp thứ tự ưu tiên cho các tính năng theo giá trị kinh doanh; cần phần 1 (Tổng quan về yêu cầu, Mục tiêu chất lượng) luôn khớp với chiến lược sản phẩm
+|Người dùng cuối/khách hàng|Ý kiến được phản ánh qua nghiên cứu UX, ticket hỗ trợ|Cần hệ thống dễ sử dụng, đáng tin cậy và nhanh; chi phối các mục tiêu chất lượng như hiệu năng và tính dễ sử dụng
+|(Các) kiến trúc sư phần mềm|Nhóm kiến trúc|Phụ trách và duy trì tài liệu này; dùng tài liệu để lý giải và truyền đạt các quyết định kỹ thuật
+|Nhóm phát triển|Nhóm kỹ thuật|Cần các khối xây dựng (phần 5) và kịch bản runtime (phần 6) rõ ràng để hiện thực (implement) cho đúng
+|Vận hành/SRE|Nhóm vận hành|Cần khung nhìn triển khai (phần 7) và các khái niệm xuyên suốt (phần 8, ví dụ: giám sát, ghi log) để vận hành hệ thống một cách đáng tin cậy
+|Phụ trách bảo mật/an toàn thông tin|Nhóm bảo mật|Rà soát kiến trúc, đối chiếu với các rủi ro (phần 11) và yêu cầu chất lượng (phần 10); cần bằng chứng cho thấy các ràng buộc về bảo mật được đáp ứng
+|Tuân thủ/pháp chế|Nhóm pháp chế/tuân thủ|Cần bằng chứng cho thấy các ràng buộc pháp lý (phần 2) được tuân thủ, ví dụ: bảo vệ dữ liệu, giấy phép
+|Nhà tài trợ dự án/ban lãnh đạo|Ban chỉ đạo|Cần tin chắc rằng các quyết định kiến trúc (phần 9) phù hợp với ngân sách, tiến độ và các mục tiêu chiến lược
+|===
+****
+endif::arc42help[]
+
+[options="header",cols="1,2,2"]
+|===
+|Vai trò/tên|Liên hệ|Kỳ vọng
+| _<Vai trò-1>_ | _<Liên hệ-1>_ | _<Kỳ vọng-1>_
+| _<Vai trò-2>_ | _<Liên hệ-2>_ | _<Kỳ vọng-2>_
+|===

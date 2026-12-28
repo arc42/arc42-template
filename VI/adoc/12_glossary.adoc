@@ -1,0 +1,44 @@
+ifndef::imagesdir[:imagesdir: ../images]
+
+[[section-glossary]]
+== Bảng thuật ngữ
+
+ifdef::arc42help[]
+[role="arc42help"]
+****
+.Nội dung
+Những thuật ngữ nghiệp vụ và kỹ thuật quan trọng nhất mà các bên liên quan sử dụng khi trao đổi về hệ thống.
+
+Bạn cũng có thể coi bảng thuật ngữ là nguồn tra cứu bản dịch nếu làm việc trong nhóm đa ngôn ngữ.
+
+.Ý nghĩa
+Bạn nên định nghĩa rõ ràng các thuật ngữ của mình để tất cả các bên liên quan:
+
+* Hiểu các thuật ngữ này theo cùng một cách
+* Không dùng từ đồng nghĩa và từ đồng âm khác nghĩa
+
+
+.Hình thức trình bày
+
+Bảng gồm các cột <Thuật ngữ> và <Định nghĩa>.
+
+Có thể thêm cột nếu bạn cần bản dịch.
+
+
+.Tham khảo thêm
+
+Xem https://docs.arc42.org/section-12/[Bảng thuật ngữ] trong tài liệu hướng dẫn arc42.
+
+****
+endif::arc42help[]
+
+[cols="e,2e" options="header"]
+|===
+|Thuật ngữ |Định nghĩa
+
+|<Thuật ngữ-1>
+|<Định nghĩa-1>
+
+|<Thuật ngữ-2>
+|<Định nghĩa-2>
+|===

@@ -1,0 +1,34 @@
+ifndef::imagesdir[:imagesdir: ../images]
+
+[[section-solution-strategy]]
+== Chiến lược giải pháp
+
+
+ifdef::arc42help[]
+[role="arc42help"]
+****
+.Nội dung
+Tóm tắt và giải thích ngắn gọn các quyết định mang tính nền tảng và các chiến lược giải pháp định hình kiến trúc hệ thống. Phần này bao gồm:
+
+* Các quyết định về công nghệ
+* Các quyết định về cách phân rã hệ thống ở mức cao nhất, ví dụ: sử dụng architectural pattern hoặc design pattern
+* Các quyết định về cách đạt được những mục tiêu chất lượng then chốt
+* Các quyết định quan trọng về mặt tổ chức, ví dụ: chọn quy trình phát triển hoặc giao một số công việc cho bên thứ ba
+
+.Ý nghĩa
+Những quyết định này là trụ cột của kiến trúc. Đây là cơ sở cho nhiều quyết định chi tiết hoặc quy tắc hiện thực (implementation) khác.
+
+.Hình thức trình bày
+Hãy giải thích ngắn gọn các quyết định then chốt này.
+
+Nêu rõ đã quyết định điều gì và vì sao quyết định như vậy,
+dựa trên bài toán cần giải quyết, các mục tiêu chất lượng và những ràng buộc then chốt.
+Về chi tiết, hãy dẫn chiếu đến các phần tiếp theo.
+
+
+.Tham khảo thêm
+
+Xem https://docs.arc42.org/section-4/[Chiến lược giải pháp] trong tài liệu hướng dẫn arc42.
+
+****
+endif::arc42help[]

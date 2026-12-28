@@ -1,0 +1,53 @@
+ifndef::imagesdir[:imagesdir: ../images]
+
+[[section-runtime-view]]
+== Khung nhìn runtime
+
+
+ifdef::arc42help[]
+[role="arc42help"]
+****
+.Nội dung
+Khung nhìn runtime (thời gian chạy) mô tả hành vi và tương tác cụ thể của các khối xây dựng trong hệ thống dưới dạng kịch bản thuộc các nhóm sau:
+
+* Các use case hoặc tính năng quan trọng: các khối xây dựng thực hiện chúng như thế nào?
+* Tương tác tại các interface bên ngoài trọng yếu: các khối xây dựng phối hợp với người dùng và hệ thống bên ngoài như thế nào?
+* Vận hành và quản trị: đưa vào sử dụng, khởi động, dừng
+* Các kịch bản lỗi và ngoại lệ
+
+Lưu ý: Tiêu chí chính để chọn trong số các kịch bản có thể có (trình tự, luồng công việc) là *tầm quan trọng đối với kiến trúc*. Điều quan trọng *không* phải là mô tả thật nhiều kịch bản. Thay vào đó, bạn nên ghi lại một số kịch bản tiêu biểu.
+
+.Ý nghĩa
+Bạn nên hiểu (instance của) các khối xây dựng trong hệ thống thực hiện nhiệm vụ và giao tiếp với nhau như thế nào lúc runtime.
+Việc ghi lại các kịch bản trong tài liệu chủ yếu là để truyền đạt kiến trúc cho những bên liên quan ngại đọc hoặc gặp khó khăn khi đọc hiểu các mô hình tĩnh (khung nhìn khối xây dựng, khung nhìn triển khai).
+
+.Hình thức trình bày
+Có nhiều ký pháp để mô tả kịch bản, ví dụ:
+
+* Danh sách các bước có đánh số (bằng ngôn ngữ tự nhiên)
+* Sơ đồ hoạt động hoặc lưu đồ
+* Sơ đồ tuần tự
+* BPMN hoặc EPC (chuỗi quy trình hướng sự kiện)
+* Máy trạng thái
+* ...
+
+
+.Tham khảo thêm
+
+Xem https://docs.arc42.org/section-6/[Khung nhìn runtime] trong tài liệu hướng dẫn arc42.
+
+****
+endif::arc42help[]
+
+=== <Kịch bản runtime 1>
+
+
+* _<chèn sơ đồ runtime hoặc mô tả kịch bản bằng văn bản>_
+* _<chèn mô tả những khía cạnh đáng chú ý trong tương tác giữa các
+instance của khối xây dựng được thể hiện trong sơ đồ này>_
+
+=== <Kịch bản runtime 2>
+
+=== ...
+
+=== <Kịch bản runtime n>

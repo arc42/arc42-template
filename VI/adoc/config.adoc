@@ -1,0 +1,33 @@
+// asciidoc settings for VI (Vietnamese)
+// ==================================
+:toc-title: Mục lục
+
+// browser tab title; the PDF cover keeps the logo
+ifdef::backend-html5[]
+:title: Mẫu tài liệu arc42
+endif::backend-html5[]
+
+// document language
+:lang: vi
+
+// enable table-of-contents
+:toc:
+
+// Vietnamese captions and labels
+:caution-caption: Thận trọng
+:important-caption: Quan trọng
+:note-caption: Ghi chú
+:tip-caption: Mẹo
+:warning-caption: Cảnh báo
+
+:appendix-caption: Phụ lục
+:example-caption: Ví dụ
+:figure-caption: Hình
+:table-caption: Bảng
+:chapter-signifier: Phần
+:version-label: Phiên bản
+:last-update-label: Cập nhật lần cuối
+
+// where are images located?
+:imagesdir: ./images
+:arc42help:

@@ -1,0 +1,29 @@
+ifndef::imagesdir[:imagesdir: ../images]
+
+[[section-architecture-constraints]]
+== Ràng buộc kiến trúc
+
+
+ifdef::arc42help[]
+[role="arc42help"]
+****
+.Nội dung
+Tất cả những yêu cầu làm hạn chế quyền tự do của kiến trúc sư phần mềm khi quyết định về thiết kế và hiện thực (implementation) hoặc về quy trình phát triển. Những ràng buộc này đôi khi vượt ra ngoài phạm vi từng hệ thống riêng lẻ và áp dụng cho toàn tổ chức hoặc toàn công ty.
+
+.Ý nghĩa
+Kiến trúc sư nên biết chính xác mình được tự do quyết định về thiết kế ở những điểm nào và phải tuân theo ràng buộc ở những điểm nào.
+Ràng buộc luôn phải được tính đến, nhưng có thể vẫn thương lượng được.
+
+.Hình thức trình bày
+Bảng đơn giản liệt kê các ràng buộc kèm giải thích.
+Nếu cần, bạn có thể chia nhỏ thành
+ràng buộc kỹ thuật, ràng buộc về tổ chức và chính trị cũng như
+các quy ước (ví dụ: hướng dẫn lập trình hoặc đánh phiên bản, quy ước viết tài liệu hoặc đặt tên).
+
+
+.Tham khảo thêm
+
+Xem https://docs.arc42.org/section-2/[Ràng buộc kiến trúc] trong tài liệu hướng dẫn arc42.
+
+****
+endif::arc42help[]
